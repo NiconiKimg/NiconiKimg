@@ -494,8 +494,8 @@
         />
       
         <line
-          x1="322.02976222380374"
-          y1="359.63856443013395"
+          x1="305.4977813335188"
+          y1="444.09397274482893"
           x2="245"
           y2="373"
           stroke="#b07219"
@@ -505,8 +505,8 @@
         />
       
         <line
-          x1="309.26324239786334"
-          y1="105"
+          x1="284.6194510280666"
+          y1="126.8092071427982"
           x2="450"
           y2="125"
           stroke="#3178C6"
@@ -516,8 +516,8 @@
         />
       
         <line
-          x1="309.26324239786334"
-          y1="105"
+          x1="284.6194510280666"
+          y1="126.8092071427982"
           x2="655"
           y2="373"
           stroke="#F1E05A"
@@ -527,8 +527,8 @@
         />
       
         <line
-          x1="573.6340898695755"
-          y1="312.2144139037349"
+          x1="652.3589870252431"
+          y1="292.9455527493293"
           x2="450"
           y2="125"
           stroke="#3178c6"
@@ -538,8 +538,8 @@
         />
       
         <line
-          x1="573.6340898695755"
-          y1="312.2144139037349"
+          x1="652.3589870252431"
+          y1="292.9455527493293"
           x2="655"
           y2="373"
           stroke="#f1e05a"
@@ -549,8 +549,8 @@
         />
       
         <line
-          x1="573.6340898695755"
-          y1="312.2144139037349"
+          x1="652.3589870252431"
+          y1="292.9455527493293"
           x2="160"
           y2="270"
           stroke="#663399"
@@ -560,8 +560,8 @@
         />
       
         <line
-          x1="573.6340898695755"
-          y1="312.2144139037349"
+          x1="652.3589870252431"
+          y1="292.9455527493293"
           x2="450"
           y2="415"
           stroke="#e34c26"
@@ -571,8 +571,8 @@
         />
       
         <line
-          x1="584.3838137622921"
-          y1="105"
+          x1="561.0007578755825"
+          y1="166.69100305535076"
           x2="655"
           y2="167"
           stroke="#3572A5"
@@ -582,8 +582,8 @@
         />
       
         <line
-          x1="584.3838137622921"
-          y1="105"
+          x1="561.0007578755825"
+          y1="166.69100305535076"
           x2="655"
           y2="373"
           stroke="#F1E05A"
@@ -593,8 +593,8 @@
         />
       
         <line
-          x1="584.3838137622921"
-          y1="105"
+          x1="561.0007578755825"
+          y1="166.69100305535076"
           x2="160"
           y2="270"
           stroke="#563D7C"
@@ -604,8 +604,8 @@
         />
       
         <line
-          x1="584.3838137622921"
-          y1="105"
+          x1="561.0007578755825"
+          y1="166.69100305535076"
           x2="450"
           y2="415"
           stroke="#E34C26"
@@ -615,8 +615,8 @@
         />
       
         <line
-          x1="584.3838137622921"
-          y1="105"
+          x1="561.0007578755825"
+          y1="166.69100305535076"
           x2="245"
           y2="167"
           stroke="#89E051"
@@ -626,8 +626,8 @@
         />
       
         <line
-          x1="502.301358371497"
-          y1="190.44127286342834"
+          x1="380.92753799508085"
+          y1="105"
           x2="450"
           y2="125"
           stroke="#3178C6"
@@ -637,8 +637,8 @@
         />
       
         <line
-          x1="502.301358371497"
-          y1="190.44127286342834"
+          x1="380.92753799508085"
+          y1="105"
           x2="655"
           y2="373"
           stroke="#F1E05A"
@@ -648,8 +648,8 @@
         />
       
         <line
-          x1="502.301358371497"
-          y1="190.44127286342834"
+          x1="380.92753799508085"
+          y1="105"
           x2="160"
           y2="270"
           stroke="#563D7C"
@@ -659,8 +659,8 @@
         />
       
         <line
-          x1="502.301358371497"
-          y1="190.44127286342834"
+          x1="380.92753799508085"
+          y1="105"
           x2="450"
           y2="415"
           stroke="#E34C26"
@@ -670,8 +670,8 @@
         />
       
         <line
-          x1="402.66795848846766"
-          y1="217.35063371064987"
+          x1="556.1865753160058"
+          y1="255.96693425868241"
           x2="655"
           y2="167"
           stroke="#3572A5"
@@ -681,8 +681,19 @@
         />
       
         <line
-          x1="338.2883220227006"
-          y1="162.42519324364585"
+          x1="502.73266270625777"
+          y1="293.11050083812813"
+          x2="655"
+          y2="167"
+          stroke="#3572A5"
+          stroke-width="0.85"
+          stroke-dasharray="none"
+          opacity="0.55"
+        />
+      
+        <line
+          x1="348.76430044979617"
+          y1="177.00591586492"
           x2="450"
           y2="125"
           stroke="#3178c6"
@@ -692,8 +703,8 @@
         />
       
         <line
-          x1="338.2883220227006"
-          y1="162.42519324364585"
+          x1="348.76430044979617"
+          y1="177.00591586492"
           x2="160"
           y2="270"
           stroke="#663399"
@@ -703,8 +714,8 @@
         />
       
         <line
-          x1="338.2883220227006"
-          y1="162.42519324364585"
+          x1="348.76430044979617"
+          y1="177.00591586492"
           x2="450"
           y2="415"
           stroke="#e34c26"
@@ -714,8 +725,8 @@
         />
       
         <line
-          x1="675.8280888626384"
-          y1="271.4453104164368"
+          x1="720.3755684420711"
+          y1="105"
           x2="655"
           y2="167"
           stroke="#3572A5"
@@ -725,8 +736,8 @@
         />
       
         <line
-          x1="589.6130461395481"
-          y1="226.6599893433401"
+          x1="377.37008202959913"
+          y1="254.44294938581243"
           x2="450"
           y2="125"
           stroke="#3178c6"
@@ -736,8 +747,8 @@
         />
       
         <line
-          x1="589.6130461395481"
-          y1="226.6599893433401"
+          x1="377.37008202959913"
+          y1="254.44294938581243"
           x2="655"
           y2="373"
           stroke="#f1e05a"
@@ -747,8 +758,8 @@
         />
       
         <line
-          x1="589.6130461395481"
-          y1="226.6599893433401"
+          x1="377.37008202959913"
+          y1="254.44294938581243"
           x2="450"
           y2="415"
           stroke="#e34c26"
@@ -758,8 +769,8 @@
         />
       
         <line
-          x1="589.6130461395481"
-          y1="226.6599893433401"
+          x1="377.37008202959913"
+          y1="254.44294938581243"
           x2="160"
           y2="270"
           stroke="#663399"
@@ -769,8 +780,8 @@
         />
       
         <line
-          x1="408.818043455848"
-          y1="309.8849995809282"
+          x1="581.5845862038536"
+          y1="108.29625211092656"
           x2="450"
           y2="125"
           stroke="#3178C6"
@@ -780,8 +791,8 @@
         />
       
         <line
-          x1="408.818043455848"
-          y1="309.8849995809282"
+          x1="581.5845862038536"
+          y1="108.29625211092656"
           x2="655"
           y2="373"
           stroke="#F1E05A"
@@ -791,8 +802,8 @@
         />
       
         <line
-          x1="408.818043455848"
-          y1="309.8849995809282"
+          x1="581.5845862038536"
+          y1="108.29625211092656"
           x2="160"
           y2="270"
           stroke="#563D7C"
@@ -802,8 +813,8 @@
         />
       
         <line
-          x1="297.15093106213874"
-          y1="239.48979507042387"
+          x1="458.3963956765511"
+          y1="206.9441284030863"
           x2="450"
           y2="125"
           stroke="#3178C6"
@@ -813,8 +824,8 @@
         />
       
         <line
-          x1="297.15093106213874"
-          y1="239.48979507042387"
+          x1="458.3963956765511"
+          y1="206.9441284030863"
           x2="655"
           y2="373"
           stroke="#F1E05A"
@@ -824,8 +835,8 @@
         />
       
         <line
-          x1="741.2119808845962"
-          y1="359.10953160464544"
+          x1="558.5979792552841"
+          y1="338.6746046896257"
           x2="740"
           y2="270"
           stroke="#7355dd"
@@ -835,8 +846,8 @@
         />
       
         <line
-          x1="741.2119808845962"
-          y1="359.10953160464544"
+          x1="558.5979792552841"
+          y1="338.6746046896257"
           x2="450"
           y2="415"
           stroke="#e34c26"
@@ -846,8 +857,8 @@
         />
       
         <line
-          x1="741.2119808845962"
-          y1="359.10953160464544"
+          x1="558.5979792552841"
+          y1="338.6746046896257"
           x2="160"
           y2="270"
           stroke="#663399"
@@ -874,31 +885,31 @@
         
           <g id="hub-python" class="network-hub" transform="translate(655, 167)">
             <!-- Hub Aura -->
-            <circle cx="0" cy="0" r="30.971515720485044" fill="#3572A5" opacity="0.2" filter="url(#stellar-glow)" class="pulsar-glow" />
+            <circle cx="0" cy="0" r="30.99974999479145" fill="#3572A5" opacity="0.2" filter="url(#stellar-glow)" class="pulsar-glow" />
             <!-- Hub Core -->
-            <circle cx="0" cy="0" r="24.971515720485044" fill="#3572A5" />
-            <circle cx="0" cy="0" r="21.971515720485044" fill="var(--color-card-bg)" />
+            <circle cx="0" cy="0" r="24.99974999479145" fill="#3572A5" />
+            <circle cx="0" cy="0" r="21.99974999479145" fill="var(--color-card-bg)" />
             <!-- Text -->
             <text x="0" y="-1" text-anchor="middle" dominant-baseline="central" style="font-size: 10px; font-weight: 700; fill: var(--color-text-primary);">
               Python
             </text>
             <text x="0" y="11" text-anchor="middle" style="font-size: 8px; font-weight: 600; fill: var(--color-text-muted);">
-              21.1%
+              21.3%
             </text>
           </g>
         
           <g id="hub-csharp" class="network-hub" transform="translate(740, 270)">
             <!-- Hub Aura -->
-            <circle cx="0" cy="0" r="30.8427733141035" fill="#7355dd" opacity="0.2" filter="url(#stellar-glow)" class="pulsar-glow" />
+            <circle cx="0" cy="0" r="30.828293060579572" fill="#7355dd" opacity="0.2" filter="url(#stellar-glow)" class="pulsar-glow" />
             <!-- Hub Core -->
-            <circle cx="0" cy="0" r="24.8427733141035" fill="#7355dd" />
-            <circle cx="0" cy="0" r="21.8427733141035" fill="var(--color-card-bg)" />
+            <circle cx="0" cy="0" r="24.828293060579572" fill="#7355dd" />
+            <circle cx="0" cy="0" r="21.828293060579572" fill="var(--color-card-bg)" />
             <!-- Text -->
             <text x="0" y="-1" text-anchor="middle" dominant-baseline="central" style="font-size: 10px; font-weight: 700; fill: var(--color-text-primary);">
               C#
             </text>
             <text x="0" y="11" text-anchor="middle" style="font-size: 8px; font-weight: 600; fill: var(--color-text-muted);">
-              20.2%
+              20.1%
             </text>
           </g>
         
@@ -978,17 +989,17 @@
           </g>
         
           <g id="repo-AnyLogicWebToolkit" class="network-repo">
-            <g transform="translate(322.02976222380374, 359.63856443013395)">
+            <g transform="translate(305.4977813335188, 444.09397274482893)">
               <circle cx="0" cy="0" r="13.850000000000001" fill="#b07219" opacity="0.25" filter="url(#stellar-glow)" />
               <circle cx="0" cy="0" r="11.850000000000001" fill="#b07219" />
               <circle cx="0" cy="0" r="4.1475" fill="#FFFFFF" opacity="0.7" />
             </g>
             <!-- Typographic Label positioned outside node -->
-            <g transform="translate(340.9, 362.6)">
+            <g transform="translate(286.6, 447.1)">
               <text
                 x="0"
                 y="0"
-                text-anchor="start"
+                text-anchor="end"
                 class="repo-label"
               >
                 AnyLogicWebToo…
@@ -996,7 +1007,7 @@
               <text
                 x="0"
                 y="10"
-                text-anchor="start"
+                text-anchor="end"
                 class="repo-sub"
               >
                 ★ 15
@@ -1005,17 +1016,17 @@
           </g>
         
           <g id="repo-Back-End-DSW" class="network-repo">
-            <g transform="translate(309.26324239786334, 105)">
+            <g transform="translate(284.6194510280666, 126.8092071427982)">
               <circle cx="0" cy="0" r="11" fill="#3178C6" opacity="0.25" filter="url(#stellar-glow)" />
               <circle cx="0" cy="0" r="9" fill="#3178C6" />
               <circle cx="0" cy="0" r="3.15" fill="#FFFFFF" opacity="0.7" />
             </g>
             <!-- Typographic Label positioned outside node -->
-            <g transform="translate(293.3, 108.0)">
+            <g transform="translate(284.6, 109.8)">
               <text
                 x="0"
                 y="0"
-                text-anchor="end"
+                text-anchor="middle"
                 class="repo-label"
               >
                 Back-End-DSW
@@ -1023,7 +1034,7 @@
               <text
                 x="0"
                 y="10"
-                text-anchor="end"
+                text-anchor="middle"
                 class="repo-sub"
               >
                 ★ 6
@@ -1032,17 +1043,17 @@
           </g>
         
           <g id="repo-github-profile-orbit" class="network-repo">
-            <g transform="translate(573.6340898695755, 312.2144139037349)">
+            <g transform="translate(652.3589870252431, 292.9455527493293)">
               <circle cx="0" cy="0" r="11.524999999999999" fill="#3178c6" opacity="0.25" filter="url(#stellar-glow)" />
               <circle cx="0" cy="0" r="9.524999999999999" fill="#3178c6" />
               <circle cx="0" cy="0" r="3.3337499999999993" fill="#FFFFFF" opacity="0.7" />
             </g>
             <!-- Typographic Label positioned outside node -->
-            <g transform="translate(590.2, 315.2)">
+            <g transform="translate(635.8, 295.9)">
               <text
                 x="0"
                 y="0"
-                text-anchor="start"
+                text-anchor="end"
                 class="repo-label"
               >
                 github-profile…
@@ -1050,7 +1061,7 @@
               <text
                 x="0"
                 y="10"
-                text-anchor="start"
+                text-anchor="end"
                 class="repo-sub"
               >
                 ★ 4
@@ -1059,17 +1070,17 @@
           </g>
         
           <g id="repo-PedemonteDigitalTwin_v2" class="network-repo">
-            <g transform="translate(584.3838137622921, 105)">
+            <g transform="translate(561.0007578755825, 166.69100305535076)">
               <circle cx="0" cy="0" r="11" fill="#3572A5" opacity="0.25" filter="url(#stellar-glow)" />
               <circle cx="0" cy="0" r="9" fill="#3572A5" />
               <circle cx="0" cy="0" r="3.15" fill="#FFFFFF" opacity="0.7" />
             </g>
             <!-- Typographic Label positioned outside node -->
-            <g transform="translate(600.4, 108.0)">
+            <g transform="translate(545.0, 169.7)">
               <text
                 x="0"
                 y="0"
-                text-anchor="start"
+                text-anchor="end"
                 class="repo-label"
               >
                 PedemonteDigit…
@@ -1077,7 +1088,7 @@
               <text
                 x="0"
                 y="10"
-                text-anchor="start"
+                text-anchor="end"
                 class="repo-sub"
               >
                 ★ 4
@@ -1086,17 +1097,17 @@
           </g>
         
           <g id="repo-Front-End-DSW" class="network-repo">
-            <g transform="translate(502.301358371497, 190.44127286342834)">
+            <g transform="translate(380.92753799508085, 105)">
               <circle cx="0" cy="0" r="11" fill="#3178C6" opacity="0.25" filter="url(#stellar-glow)" />
               <circle cx="0" cy="0" r="9" fill="#3178C6" />
               <circle cx="0" cy="0" r="3.15" fill="#FFFFFF" opacity="0.7" />
             </g>
             <!-- Typographic Label positioned outside node -->
-            <g transform="translate(518.3, 193.4)">
+            <g transform="translate(380.9, 88.0)">
               <text
                 x="0"
                 y="0"
-                text-anchor="start"
+                text-anchor="middle"
                 class="repo-label"
               >
                 Front-End-DSW
@@ -1104,7 +1115,7 @@
               <text
                 x="0"
                 y="10"
-                text-anchor="start"
+                text-anchor="middle"
                 class="repo-sub"
               >
                 ★ 5
@@ -1113,13 +1124,13 @@
           </g>
         
           <g id="repo-Hyperparameters-Optimization" class="network-repo">
-            <g transform="translate(402.66795848846766, 217.35063371064987)">
+            <g transform="translate(556.1865753160058, 255.96693425868241)">
               <circle cx="0" cy="0" r="11" fill="#3572A5" opacity="0.25" filter="url(#stellar-glow)" />
               <circle cx="0" cy="0" r="9" fill="#3572A5" />
               <circle cx="0" cy="0" r="3.15" fill="#FFFFFF" opacity="0.7" />
             </g>
             <!-- Typographic Label positioned outside node -->
-            <g transform="translate(418.7, 220.4)">
+            <g transform="translate(572.2, 259.0)">
               <text
                 x="0"
                 y="0"
@@ -1140,13 +1151,13 @@
           </g>
         
           <g id="repo-NiconiKimg" class="network-repo">
-            <g transform="translate(504.55694787592967, 354.0942529610388)">
+            <g transform="translate(332.6345850363568, 374.67539480854606)">
               <circle cx="0" cy="0" r="8.149999999999999" fill="#64748B" opacity="0.25" filter="url(#stellar-glow)" />
               <circle cx="0" cy="0" r="6.1499999999999995" fill="#64748B" />
               <circle cx="0" cy="0" r="2.1525" fill="#FFFFFF" opacity="0.7" />
             </g>
             <!-- Typographic Label positioned outside node -->
-            <g transform="translate(517.7, 357.1)">
+            <g transform="translate(345.8, 377.7)">
               <text
                 x="0"
                 y="0"
@@ -1167,13 +1178,13 @@
           </g>
         
           <g id="repo-shopping-paseo-del-rio" class="network-repo">
-            <g transform="translate(291.65565594738854, 299.4192964770274)">
+            <g transform="translate(287.02311129852785, 296.78745554481543)">
               <circle cx="0" cy="0" r="7.625" fill="#64748B" opacity="0.25" filter="url(#stellar-glow)" />
               <circle cx="0" cy="0" r="5.625" fill="#64748B" />
               <circle cx="0" cy="0" r="1.9687499999999998" fill="#FFFFFF" opacity="0.7" />
             </g>
             <!-- Typographic Label positioned outside node -->
-            <g transform="translate(279.0, 302.4)">
+            <g transform="translate(274.4, 299.8)">
               <text
                 x="0"
                 y="0"
@@ -1193,14 +1204,41 @@
             </g>
           </g>
         
+          <g id="repo-gcp-data-engineering-platform" class="network-repo">
+            <g transform="translate(502.73266270625777, 293.11050083812813)">
+              <circle cx="0" cy="0" r="7.625" fill="#3572A5" opacity="0.25" filter="url(#stellar-glow)" />
+              <circle cx="0" cy="0" r="5.625" fill="#3572A5" />
+              <circle cx="0" cy="0" r="1.9687499999999998" fill="#FFFFFF" opacity="0.7" />
+            </g>
+            <!-- Typographic Label positioned outside node -->
+            <g transform="translate(515.4, 296.1)">
+              <text
+                x="0"
+                y="0"
+                text-anchor="start"
+                class="repo-label"
+              >
+                gcp-data-engin…
+              </text>
+              <text
+                x="0"
+                y="10"
+                text-anchor="start"
+                class="repo-sub"
+              >
+                Python
+              </text>
+            </g>
+          </g>
+        
           <g id="repo-isw-testing" class="network-repo">
-            <g transform="translate(338.2883220227006, 162.42519324364585)">
+            <g transform="translate(348.76430044979617, 177.00591586492)">
               <circle cx="0" cy="0" r="7.1" fill="#3178c6" opacity="0.25" filter="url(#stellar-glow)" />
               <circle cx="0" cy="0" r="5.1" fill="#3178c6" />
               <circle cx="0" cy="0" r="1.7849999999999997" fill="#FFFFFF" opacity="0.7" />
             </g>
             <!-- Typographic Label positioned outside node -->
-            <g transform="translate(350.4, 165.4)">
+            <g transform="translate(360.9, 180.0)">
               <text
                 x="0"
                 y="0"
@@ -1221,17 +1259,17 @@
           </g>
         
           <g id="repo-Genetic-Algorithms" class="network-repo">
-            <g transform="translate(675.8280888626384, 271.4453104164368)">
+            <g transform="translate(720.3755684420711, 105)">
               <circle cx="0" cy="0" r="7.1" fill="#3572A5" opacity="0.25" filter="url(#stellar-glow)" />
               <circle cx="0" cy="0" r="5.1" fill="#3572A5" />
               <circle cx="0" cy="0" r="1.7849999999999997" fill="#FFFFFF" opacity="0.7" />
             </g>
             <!-- Typographic Label positioned outside node -->
-            <g transform="translate(663.7, 274.4)">
+            <g transform="translate(732.5, 108.0)">
               <text
                 x="0"
                 y="0"
-                text-anchor="end"
+                text-anchor="start"
                 class="repo-label"
               >
                 Genetic-Algori…
@@ -1239,7 +1277,7 @@
               <text
                 x="0"
                 y="10"
-                text-anchor="end"
+                text-anchor="start"
                 class="repo-sub"
               >
                 Python
@@ -1248,17 +1286,17 @@
           </g>
         
           <g id="repo-acopios-pm" class="network-repo">
-            <g transform="translate(589.6130461395481, 226.6599893433401)">
+            <g transform="translate(377.37008202959913, 254.44294938581243)">
               <circle cx="0" cy="0" r="6.725" fill="#3178c6" opacity="0.25" filter="url(#stellar-glow)" />
               <circle cx="0" cy="0" r="4.725" fill="#3178c6" />
               <circle cx="0" cy="0" r="1.6537499999999998" fill="#FFFFFF" opacity="0.7" />
             </g>
             <!-- Typographic Label positioned outside node -->
-            <g transform="translate(601.3, 229.7)">
+            <g transform="translate(365.6, 257.4)">
               <text
                 x="0"
                 y="0"
-                text-anchor="start"
+                text-anchor="end"
                 class="repo-label"
               >
                 acopios-pm
@@ -1266,7 +1304,7 @@
               <text
                 x="0"
                 y="10"
-                text-anchor="start"
+                text-anchor="end"
                 class="repo-sub"
               >
                 TypeScript
@@ -1275,17 +1313,17 @@
           </g>
         
           <g id="repo-Front-End-SIGMA-LA" class="network-repo">
-            <g transform="translate(408.818043455848, 309.8849995809282)">
+            <g transform="translate(581.5845862038536, 108.29625211092656)">
               <circle cx="0" cy="0" r="11" fill="#3178C6" opacity="0.25" filter="url(#stellar-glow)" />
               <circle cx="0" cy="0" r="9" fill="#3178C6" />
               <circle cx="0" cy="0" r="3.15" fill="#FFFFFF" opacity="0.7" />
             </g>
             <!-- Typographic Label positioned outside node -->
-            <g transform="translate(392.8, 312.9)">
+            <g transform="translate(597.6, 111.3)">
               <text
                 x="0"
                 y="0"
-                text-anchor="end"
+                text-anchor="start"
                 class="repo-label"
               >
                 Front-End-SIGM…
@@ -1293,7 +1331,7 @@
               <text
                 x="0"
                 y="10"
-                text-anchor="end"
+                text-anchor="start"
                 class="repo-sub"
               >
                 TypeScript
@@ -1302,17 +1340,17 @@
           </g>
         
           <g id="repo-Back-End-SIGMA-LA" class="network-repo">
-            <g transform="translate(297.15093106213874, 239.48979507042387)">
+            <g transform="translate(458.3963956765511, 206.9441284030863)">
               <circle cx="0" cy="0" r="11" fill="#3178C6" opacity="0.25" filter="url(#stellar-glow)" />
               <circle cx="0" cy="0" r="9" fill="#3178C6" />
               <circle cx="0" cy="0" r="3.15" fill="#FFFFFF" opacity="0.7" />
             </g>
             <!-- Typographic Label positioned outside node -->
-            <g transform="translate(281.2, 242.5)">
+            <g transform="translate(474.4, 209.9)">
               <text
                 x="0"
                 y="0"
-                text-anchor="end"
+                text-anchor="start"
                 class="repo-label"
               >
                 Back-End-SIGMA…
@@ -1320,7 +1358,7 @@
               <text
                 x="0"
                 y="10"
-                text-anchor="end"
+                text-anchor="start"
                 class="repo-sub"
               >
                 TypeScript
@@ -1329,17 +1367,17 @@
           </g>
         
           <g id="repo-CookingSharp" class="network-repo">
-            <g transform="translate(741.2119808845962, 359.10953160464544)">
+            <g transform="translate(558.5979792552841, 338.6746046896257)">
               <circle cx="0" cy="0" r="6.275" fill="#7355dd" opacity="0.25" filter="url(#stellar-glow)" />
               <circle cx="0" cy="0" r="4.275" fill="#7355dd" />
               <circle cx="0" cy="0" r="1.49625" fill="#FFFFFF" opacity="0.7" />
             </g>
             <!-- Typographic Label positioned outside node -->
-            <g transform="translate(752.5, 362.1)">
+            <g transform="translate(547.3, 341.7)">
               <text
                 x="0"
                 y="0"
-                text-anchor="start"
+                text-anchor="end"
                 class="repo-label"
               >
                 CookingSharp
@@ -1347,7 +1385,7 @@
               <text
                 x="0"
                 y="10"
-                text-anchor="start"
+                text-anchor="end"
                 class="repo-sub"
               >
                 C#
@@ -1356,17 +1394,17 @@
           </g>
         
           <g id="repo-Entornos-Graficos-UTN" class="network-repo">
-            <g transform="translate(503.8404790403404, 264.46867253096093)">
+            <g transform="translate(407.4440194262824, 332.216084236322)">
               <circle cx="0" cy="0" r="6.275" fill="#64748B" opacity="0.25" filter="url(#stellar-glow)" />
               <circle cx="0" cy="0" r="4.275" fill="#64748B" />
               <circle cx="0" cy="0" r="1.49625" fill="#FFFFFF" opacity="0.7" />
             </g>
             <!-- Typographic Label positioned outside node -->
-            <g transform="translate(515.1, 267.5)">
+            <g transform="translate(396.2, 335.2)">
               <text
                 x="0"
                 y="0"
-                text-anchor="start"
+                text-anchor="end"
                 class="repo-label"
               >
                 Entornos-Grafi…
@@ -1374,7 +1412,7 @@
               <text
                 x="0"
                 y="10"
-                text-anchor="start"
+                text-anchor="end"
                 class="repo-sub"
               >
                 Markdown
@@ -1385,7 +1423,7 @@
       
     <g class="footer-group">
       <!-- Spectrum Bar -->
-      <rect x="32.0" y="502" width="311.0" height="6" rx="2" fill="#3178C6" /><rect x="344.5" y="502" width="176.4" height="6" rx="2" fill="#3572A5" /><rect x="522.4" y="502" width="168.9" height="6" rx="2" fill="#7355dd" /><rect x="692.8" y="502" width="81.1" height="6" rx="2" fill="#F1E05A" /><rect x="775.4" y="502" width="43.5" height="6" rx="2" fill="#e34c26" />
+      <rect x="32.0" y="502" width="311.0" height="6" rx="2" fill="#3178C6" /><rect x="344.5" y="502" width="178.1" height="6" rx="2" fill="#3572A5" /><rect x="524.1" y="502" width="168.0" height="6" rx="2" fill="#7355dd" /><rect x="693.6" y="502" width="81.1" height="6" rx="2" fill="#F1E05A" /><rect x="776.2" y="502" width="43.5" height="6" rx="2" fill="#e34c26" />
 
       <!-- Legend Items -->
       
@@ -1396,12 +1434,12 @@
       
         <g transform="translate(157.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#3572A5" />
-          <text x="14" y="8" class="legend-text">Python <tspan class="legend-pct">21.1%</tspan></text>
+          <text x="14" y="8" class="legend-text">Python <tspan class="legend-pct">21.3%</tspan></text>
         </g>
       
         <g transform="translate(250.0, 520)">
           <circle cx="4" cy="4" r="4" fill="#7355dd" />
-          <text x="14" y="8" class="legend-text">C# <tspan class="legend-pct">20.2%</tspan></text>
+          <text x="14" y="8" class="legend-text">C# <tspan class="legend-pct">20.1%</tspan></text>
         </g>
       
         <g transform="translate(340.0, 520)">
@@ -1418,7 +1456,7 @@
       <!-- Octo-Orbit Brand / Telemetry Timestamp on the right -->
       <g transform="translate(868, 524)">
         <text x="0" y="0" text-anchor="end" class="watermark-text">
-          ✦ github-profile-orbit • 2026-12-01
+          ✦ github-profile-orbit • 2026-12-02
         </text>
       </g>
     </g>
