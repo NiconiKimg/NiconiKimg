@@ -864,13 +864,13 @@
             
             
             
-            <circle cx="0" cy="0" r="9.5" fill="#3572A5" opacity="0.25" filter="url(#stellar-glow)" />
-            <circle cx="0" cy="0" r="7.5" fill="#3572A5" />
-            <circle cx="0" cy="0" r="2.625" fill="#FFFFFF" opacity="0.6" />
+            <circle cx="0" cy="0" r="8.8" fill="#3572A5" opacity="0.25" filter="url(#stellar-glow)" />
+            <circle cx="0" cy="0" r="6.8" fill="#3572A5" />
+            <circle cx="0" cy="0" r="2.38" fill="#FFFFFF" opacity="0.6" />
           </g>
 
           <!-- Typographic Label -->
-          <g transform="translate(510.4, 90.2)">
+          <g transform="translate(510.1, 90.9)">
             <text
               x="0"
               y="0"
@@ -932,7 +932,7 @@
       <!-- Octo-Orbit Brand / Telemetry Timestamp on the right -->
       <g transform="translate(868, 524)">
         <text x="0" y="0" text-anchor="end" class="watermark-text">
-          ✦ github-profile-orbit • 2026-12-04
+          ✦ github-profile-orbit • 2026-12-05
         </text>
       </g>
     </g>
