@@ -333,9 +333,9 @@
       <text x="0" y="44" class="subtitle-text">
         <tspan class="rank-badge">Systems Engineering Student</tspan>
         <tspan class="bullet-sep"> • </tspan>
-        <tspan>Primary: TypeScript</tspan>
+        <tspan>Primary: Python</tspan>
         <tspan class="bullet-sep"> • </tspan>
-        <tspan>16 Repositories</tspan>
+        <tspan>15 Repositories</tspan>
       </text>
 
       <!-- Metric Pills on the right (if enabled) -->
@@ -730,7 +730,7 @@
               text-anchor="end"
               class="repo-sub"
             >
-              ★ 4 • Python (33%)
+              ★ 4 • Python
             </text>
           </g>
         </g>
@@ -932,7 +932,7 @@
       <!-- Octo-Orbit Brand / Telemetry Timestamp on the right -->
       <g transform="translate(868, 524)">
         <text x="0" y="0" text-anchor="end" class="watermark-text">
-          ✦ github-profile-orbit • 2026-12-15
+          ✦ github-profile-orbit • 2026-12-16
         </text>
       </g>
     </g>
